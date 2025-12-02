@@ -1,0 +1,24 @@
+# === Embedding（与实验一保持一致） ===
+embedding_model: "shibing624/text2vec-base-chinese"
+
+# === Chroma 数据库路径（与实验一完全一致） ===
+chroma_dir: "./dongpo_chroma" # ← 主人实验一构建的位置
+chroma_collection: "dongpo_collection" # ← 主人实验一使用的collection名字
+
+# === LLM：千问 API（仅用于生成回复） ===
+llm:
+  provider: "qwen"
+  model: "qwen2.5-7b-instruct"
+  api_key: "${QWEN_API_KEY}"
+  api_base: "https://dashscope.aliyuncs.com/compatible-mode/v1"
+  temperature: 0.0
+
+# === 检索器 ===
+retriever:
+  top_k: 5
+
+# === TTS（随便，可关） ===
+tts:
+  provider: "pyttsx3"
+  save_audio: true
+  audio_dir: "./tts_outputs"

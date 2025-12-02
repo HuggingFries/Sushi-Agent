@@ -1,0 +1,20 @@
+*.mp3
+*.mp4
+
+*.pptx
+
+苏轼文献/*.pdf
+
+dongpo_chroma/*
+
+tts_outputs/*.wav
+
+测试.md
+
+images/
+*.png
+*.jpg
+*.jpeg
+
+东坡全集 - 副本/*
+xhtml_files/*
